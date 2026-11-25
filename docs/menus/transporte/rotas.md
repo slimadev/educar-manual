@@ -23,7 +23,7 @@ O gestor do transporte e o director são avisados de cada pedido. Quando é o pr
 
 1. Escolha o **Ano lectivo** e use **Criar rota**.
 2. Dê o **Nome da rota** (por exemplo "Matola – manhã") e escolha o **Turno**: manhã, tarde, noite ou dia inteiro.
-3. Escolha a **Carrinha**, o **Motorista** e, se houver, o **Vigilante**.
+3. Escolha a **Carrinha** (cada uma aparece com a matrícula, a marca, o proprietário e os lugares), o **Motorista** e, se houver, o **Vigilante**.
 4. Indique as horas: **Partida (ida)** da primeira paragem, **Chegada à escola** e **Saída da escola** na volta.
 5. Use **Criar a rota**.
 

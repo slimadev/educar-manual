@@ -12,14 +12,16 @@ Em cada inscrição vê a rota e a zona, o sentido, os meses, o preço por mês 
 
 ## Inscrever um aluno
 
-1. Em **Inscrever um aluno**, escreva o nome ou o número de processo e use **Inscrever** no aluno certo.
-2. Escolha a **Rota**: aparecem os lugares livres na ida e na volta.
+1. Em **Inscrever um aluno**, escreva o nome ou o **código do aluno** e use **Inscrever** no aluno certo. O aluno com o código exacto aparece primeiro.
+2. Escolha a **Rota**: aparecem os lugares livres na ida e na volta. Cada rota aparece com o nome, o turno, a matrícula da carrinha e o proprietário (ou "Escola", se a carrinha é da escola), por ordem do nome. Assim distinguem-se rotas de nome parecido.
 3. Escolha a **Zona**: aparece o ponto de recolha.
 4. Escolha o **Sentido**: ida e volta, só ida ou só volta. Só aparecem os sentidos que têm preço nessa zona, e o preço do mês aparece logo.
 5. Escolha os meses (**De** e **Até**) e escreva uma observação, se for preciso (por exemplo "recolher em casa da avó").
 6. Use **Inscrever**.
 
 ![Inscrever um aluno numa rota](img/inscrever.png)
+
+Também se inscreve um aluno na sua ficha (Matrícula e Turmas › Pesquisar turma › aluno), no cartão **Transporte escolar**: veja [Ficha do aluno](../matricula-e-turmas/pesquisar-turma.md#ficha-do-aluno).
 
 Quando é a escola que cobra, as mensalidades do transporte entram logo nas contas do aluno, uma por mês ("Transporte escolar · Março 2026"), com a mesma data-limite da propina desse mês. Pagam-se na secretaria como as outras contas, com recibo.
 

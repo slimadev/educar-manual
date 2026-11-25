@@ -18,7 +18,11 @@ Cada linha mostra o número do aluno na turma, o processo, o código, a turma, o
 
 ## Ficha do aluno
 
-O topo mostra os dados do aluno e o resumo das contas: por pagar, em atraso, valor por pagar e total pago. Os separadores:
+O topo mostra os dados do aluno e o resumo das contas: por pagar, em atraso, valor por pagar e total pago.
+
+Por baixo, o cartão **Transporte escolar** (para a secretaria, a direcção e o gestor do transporte) mostra a inscrição do aluno no transporte do ano: a rota, a zona, o sentido e os meses. Se não está inscrito, **Inscrever no transporte** abre ali mesmo o formulário da [inscrição](../transporte/inscricoes.md#inscrever-um-aluno). **Ver em Transporte** abre a inscrição em Transporte › Inscrições.
+
+Os separadores:
 
 | Separador | Para quê |
 |---|---|
