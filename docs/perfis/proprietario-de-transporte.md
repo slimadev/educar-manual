@@ -1,6 +1,6 @@
 # Proprietário de transporte
 
-**Perfil:** Proprietário de transporte. A conta é criada pelo gestor do transporte da escola, na ficha do proprietário; quem trabalha com várias escolas tem uma só conta.
+**Perfil:** Proprietário de transporte. A conta é criada pelo gestor do transporte da escola, na ficha do proprietário, ou pela ELIXIR, para os transportadores da rede ELIXIR. Entra no transporte do proprietário (uma entidade própria, com o seu logótipo); quem trabalha com várias escolas tem uma só conta e escolhe a escola em cada página.
 
 O dono de carrinhas particulares que trabalham com a escola. Acompanha as suas carrinhas, os documentos e os motoristas, cria e muda rotas, horários e preços (com a aprovação da escola, quando é a escola que cobra), inscreve alunos nas suas rotas e vê os acertos com a escola. Usa o site e a app.
 

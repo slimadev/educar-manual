@@ -17,7 +17,7 @@ Quando a carrinha trabalha em várias escolas, os dados e os documentos são os 
 
 ## Motoristas e vigilantes
 
-Use **Registar motorista ou vigilante** e indique o nome, a função, o telefone e, no motorista, a carta de condução e a validade. **Corrigir** muda os dados; desligar **No activo** tira a pessoa das rotas novas.
+Use **Registar motorista ou vigilante** e indique o nome, a função, o NUIT (obrigatório), o telefone e, no motorista, a carta de condução e a validade. **Corrigir** muda os dados; desligar **No activo** tira a pessoa das rotas novas.
 
 ![Motoristas e vigilantes do proprietário](img/motoristas.png)
 

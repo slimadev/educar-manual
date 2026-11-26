@@ -11,9 +11,11 @@ O menu do proprietário de carrinhas que trabalha com a escola. Mostra só o que
 
 ## Entrar
 
-A conta do proprietário é criada pelo gestor do transporte da escola, em [Transporte › Proprietários](../transporte/proprietarios.md#dar-acesso-ao-proprietario). O proprietário entra com o telemóvel e a senha inicial que lhe dão, e muda-a na primeira entrada.
+A conta do proprietário é criada pelo gestor do transporte da escola, em [Transporte › Proprietários](../transporte/proprietarios.md#dar-acesso-ao-proprietario), ou pela ELIXIR, para os transportadores da rede ELIXIR. O proprietário entra com o telemóvel e a senha inicial que lhe dão, e muda-a na primeira entrada.
 
-Quem trabalha com várias escolas tem uma só conta: ao entrar, escolhe a escola. As carrinhas, os motoristas, os documentos e os seus dados são os mesmos em todas as escolas; as rotas, os alunos e os acertos são de cada escola.
+O transporte é uma entidade própria, como a escola: ao entrar, o proprietário está no seu transporte, com o seu nome e o seu logótipo, e não no da escola. Vai direito ao **Resumo**.
+
+Quem trabalha com várias escolas tem uma só conta. No topo de cada página, em **Escola**, escolhe a escola em que está a trabalhar; a escolha fica guardada para a próxima vez. As carrinhas, os motoristas, os documentos e os seus dados são os mesmos em todas as escolas; as rotas, os alunos e os acertos são de cada escola.
 
 Na app do EDUCAR, o proprietário vê as carrinhas, as rotas com os alunos, os pedidos e os acertos, renova documentos, trata dos motoristas e muda as zonas. Criar rotas e inscrever alunos faz-se no site. Ver [A app](../../primeiros-passos/app.md#proprietario-de-transporte).
 

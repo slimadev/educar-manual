@@ -11,14 +11,20 @@ Os donos das carrinhas particulares que trabalham com a escola, pessoas ou empre
 ## Registar um proprietário
 
 1. Use **Registar proprietário**.
-2. Escreva o **Nome**, escolha o **Tipo** (pessoa singular ou empresa) e o **Telefone**.
-3. Se tiver, escreva o **NUIT** (9 algarismos), o **Email** e a **Morada**.
+2. Escreva o **Nome**, escolha o **Tipo** (pessoa singular ou pessoa colectiva) e o **Telefone**.
+3. Escreva o **NUIT** (9 algarismos, obrigatório) e, se tiver, o **Email** e a **Morada**.
 4. Indique onde se lhe paga: o **Banco** e a **Conta ou NIB**, ou a carteira **M-Pesa / e-Mola**. As finanças vêem estes dados no acerto.
 5. Use **Registar o proprietário**.
 
 Depois registe as suas [carrinhas](carrinhas.md) e o [acordo do ano](acordos.md).
 
-Um proprietário que já trabalha com outra escola no EDUCAR é o mesmo registo: ao registá-lo com o mesmo NUIT, fica associado também a esta escola, com os dados que já tinha. Os seus dados, as carrinhas, os documentos e os motoristas são os mesmos em todas as escolas; os acordos, as rotas e os alunos são de cada escola.
+Cada proprietário é uma entidade no EDUCAR, identificada pelo NUIT, com o seu nome e logótipo. Um proprietário que já trabalha com outra escola é o mesmo registo: ao registá-lo com o mesmo NUIT, fica associado também a esta escola, com os dados que já tinha. Os seus dados, as carrinhas, os documentos e os motoristas são os mesmos em todas as escolas; os acordos, as rotas e os alunos são de cada escola.
+
+## Transportadores da rede ELIXIR
+
+Alguns transportadores são da rede ELIXIR: aparecem com **Rede ELIXIR**. É a ELIXIR que os liga às escolas onde fazem transporte e lhes dá acesso; a escola não corrige os seus dados nem lhes dá acesso. Registar aqui o NUIT de um transportador da rede não o liga à escola: fale com a ELIXIR.
+
+Um proprietário registado pela escola pode passar para a rede ELIXIR, com as carrinhas, as rotas e as inscrições que tem.
 
 ## Dar acesso ao proprietário
 
@@ -31,7 +37,7 @@ O proprietário pode ter conta no EDUCAR, no site e na app, para acompanhar as s
 
 ![Dar acesso ao proprietário](img/dar-acesso.png)
 
-Se já há uma conta com o telemóvel (por exemplo, de encarregado de educação), essa conta passa a ter também o acesso de proprietário. O proprietário com acesso aparece com **Tem acesso**. A conta tem o acesso em todas as escolas com que o proprietário trabalha.
+Se já há uma conta com o telemóvel (por exemplo, de encarregado de educação), essa conta passa a ter também o acesso de proprietário. O proprietário com acesso aparece com **Tem acesso**. A conta entra no transporte do proprietário e dá acesso a todas as escolas com que ele trabalha.
 
 O gestor do transporte é avisado das mudanças que o proprietário faz.
 

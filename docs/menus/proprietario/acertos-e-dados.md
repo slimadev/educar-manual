@@ -19,3 +19,7 @@ Fica acertado quando as finanças da escola fazem o acerto, em [Tesouraria › A
 O nome, o NUIT, o telefone, o email, a morada e onde a escola lhe paga: o banco e a conta ou NIB, ou a carteira M-Pesa / e-Mola. Estes dados são os mesmos em todas as escolas com que trabalha.
 
 ![Os dados do proprietário](img/os-meus-dados.png)
+
+### Logótipo
+
+Em **Logótipo**, escolha a imagem do seu transporte (PNG ou JPG, até 512 KB) e use **Gravar logótipo**. Aparece no topo das suas páginas a partir da próxima entrada.
