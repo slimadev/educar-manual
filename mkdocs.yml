@@ -181,6 +181,7 @@ nav:
           - "Visão geral e resumo": menus/proprietario/index.md
           - "Carrinhas e motoristas": menus/proprietario/carrinhas-e-motoristas.md
           - "Rotas e alunos": menus/proprietario/rotas-e-alunos.md
+          - "Cobrança": menus/proprietario/cobranca.md
           - "Acertos e os meus dados": menus/proprietario/acertos-e-dados.md
       - "Relatórios e Estatísticas":
           - "Visão geral": menus/relatorios-e-estatisticas/index.md

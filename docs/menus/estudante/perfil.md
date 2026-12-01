@@ -17,10 +17,13 @@ No topo aparecem o código do aluno, o número de processo, a classe, a turma e 
 | **Contas por pagar** | As contas ainda não pagas e as que estão em atraso |
 | **Pagamentos** | Os pagamentos feitos, com o recibo de cada um |
 | **Situação pedagógica** | As médias de cada disciplina nos trimestres já encerrados e, com o ano fechado, as notas finais |
+| **Transporte** | Só quando o transporte é cobrado pelo transportador: as mensalidades dele, com o estado de cada mês, o contacto e onde pagar, e o recibo dos meses pagos |
 
 ![Pagamentos do aluno](img/perfil-pagamentos.png)
 
 **Extracto de contas**, no topo, abre o extracto do aluno, e **Recibo** abre o recibo de um pagamento. As notas das avaliações estão em [Avaliações Realizadas](avaliacoes-realizadas.md).
+
+As mensalidades do separador **Transporte** pagam-se directamente ao transportador, que passa o recibo. Não contam nas contas da escola.
 
 ## Contas fora do prazo
 

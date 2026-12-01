@@ -7,6 +7,7 @@ O menu do proprietário de carrinhas que trabalha com a escola. Mostra só o que
 | [Resumo](index.md#resumo) | Os números da escola e o acordo do ano |
 | [Carrinhas e motoristas](carrinhas-e-motoristas.md) | Os dados das carrinhas, os documentos com validade e os motoristas e vigilantes |
 | [Rotas e alunos](rotas-e-alunos.md) | As rotas, as zonas e os preços, os pedidos à escola e as inscrições dos alunos |
+| [Cobrança](cobranca.md) | As mensalidades dos alunos, quando é o transportador que cobra: os pagamentos e os recibos |
 | [Acertos e os meus dados](acertos-e-dados.md) | O que a escola paga ou o que se entrega à escola, os extractos, e o contacto e a conta onde recebe |
 
 ## Entrar
