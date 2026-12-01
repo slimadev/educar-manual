@@ -21,6 +21,7 @@ O que se pode fazer na app:
     - a carrinha, o motorista e o vigilante, com um botão para lhes ligar;
     - se a mensalidade se paga na escola (está nas contas) ou ao proprietário da carrinha;
     - o aviso de suspensão por falta de pagamento, e as inscrições terminadas;
+- responder ao **inquérito aos professores**, quando a escola o abre (só o próprio aluno, na sua conta): em **Mais › Inquérito**, cada professor da turma, avaliado ou por avaliar, e para cada um as perguntas de 1 a 5 e um comentário opcional. As respostas são anónimas (ver [Inquérito aos professores](../menus/estudante/inquerito-aos-professores.md));
 - receber os avisos da escola;
 - pedir documentos (por exemplo uma declaração) e acompanhar o pedido até estar pronto;
 - nos exames:
@@ -41,6 +42,7 @@ Sem transporte, **Procurar transporte** mostra as rotas do ano com lugar livre a
 ![Faltas do aluno, dia a dia](img/app-aluno-faltas.png){ width="260" }
 ![Transporte escolar do aluno na app](img/app-aluno-transporte.png){ width="260" }
 ![Procurar transporte na app](img/app-aluno-procurar-transporte.png){ width="260" }
+![Inquérito aos professores na app](img/app-aluno-inquerito.png){ width="260" }
 
 Na imagem do transporte, o Horário e as Notas têm um cadeado: o aluno tem contas em atraso.
 
