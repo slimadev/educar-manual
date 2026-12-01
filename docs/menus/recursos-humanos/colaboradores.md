@@ -13,10 +13,10 @@ A coluna **Dossiê** mostra quantos documentos obrigatórios faltam (bilhete de 
 
 ## Registar um colaborador
 
-A pessoa tem de estar registada em [Pessoas](pessoas.md).
-
 1. Use **Registar colaborador**.
-2. Em **Pessoa**, escreva o nome, o NUIT ou o número do documento e escolha a pessoa na lista.
+2. Escolha a pessoa:
+    - **Pessoa já registada** (em [Pessoas](pessoas.md)): escreva o nome, o NUIT ou o número do documento e escolha-a na lista;
+    - **Pessoa nova**: escreva o **Nome**, o **Apelido**, o **NUIT** (9 algarismos), o **Sexo**, a **Data de nascimento** e, se tiver, o **Contacto** e o **Email**. A pessoa fica registada em Pessoas, onde depois se completam o documento de identificação, a naturalidade, os pais e a morada. Se o NUIT já for de alguém, o sistema diz de quem é: escolha-a em **Pessoa já registada**.
 3. Escolha a **Categoria** (Administrativo, Auxiliar ou Docente) e escreva a **Função** (por exemplo, Secretária, Guarda). O **Sector** e a **Data de admissão** são opcionais.
 4. Use **Registar**. O colaborador recebe o número seguinte da escola e abre-se a ficha, para completar o dossiê.
 
