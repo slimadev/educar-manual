@@ -1,16 +1,37 @@
-# Proprietários
+# Transportadores
 
-**Menu:** Transporte › Proprietários
+**Menu:** Transporte › Transportadores e Transporte › Frota da escola
 **Quem vê:** Gestor do transporte, Director, Director pedagógico, Director financeiro, Funcionário das finanças, Chefe da secretaria, Funcionário da secretaria
 **Quem regista e corrige:** Gestor do transporte, Director
 
-Os donos das carrinhas particulares que trabalham com a escola, pessoas ou empresas, e onde se lhes paga.
+Os transportadores (donos das carrinhas particulares) que trabalham com a escola, pessoas ou empresas, e onde se lhes paga. No topo está a **Frota da escola**; cada transportador abre-se com **Abrir**.
 
-![Proprietários das carrinhas particulares](img/proprietarios.png)
+## A ficha do transportador
+
+**Abrir** mostra a ficha do transportador: o nome, o tipo, o NUIT e o telefone, e os separadores com tudo o que é dele nesta escola:
+
+| Separador | O que mostra |
+|---|---|
+| **Dados** | Os dados do transportador, **Corrigir** e **Dar acesso** |
+| **Convénio** | O [acordo do ano](acordos.md): quem cobra ao encarregado e a comissão da escola |
+| **Carrinhas** | As suas [carrinhas](carrinhas.md), com os documentos; **Registar carrinha** já o traz escolhido |
+| **Motoristas** | Os seus [motoristas e vigilantes](motoristas.md) |
+| **Rotas** | As [rotas](rotas.md) feitas pelas suas carrinhas e os pedidos dele à espera da escola |
+| **Inscrições** | Os alunos [inscritos](inscricoes.md) nas suas rotas |
+
+O que se faz num separador (registar, corrigir, mudar o ano) fica na ficha. **Transportadores** volta à lista.
+
+![A ficha do transportador](img/ficha-transportador.png)
+
+## Frota da escola
+
+As carrinhas da própria escola, os seus motoristas e vigilantes, as rotas que fazem e os alunos inscritos, com os mesmos separadores (sem Dados nem Convénio: as carrinhas da escola não têm acordo).
+
+![Transportadores e a frota da escola](img/proprietarios.png)
 
 ## Registar um proprietário
 
-1. Use **Registar proprietário**.
+1. Use **Registar transportador**.
 2. Escreva o **Nome**, escolha o **Tipo** (pessoa singular ou pessoa colectiva) e o **Telefone**.
 3. Escreva o **NUIT** (9 algarismos, obrigatório) e, se tiver, o **Email** e a **Morada**.
 4. Indique onde se lhe paga: o **Banco** e a **Conta ou NIB**, ou a carteira **M-Pesa / e-Mola**. As finanças vêem estes dados no acerto.

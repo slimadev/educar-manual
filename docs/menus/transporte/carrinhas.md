@@ -1,6 +1,6 @@
 # Carrinhas
 
-**Menu:** Transporte › Carrinhas
+**Menu:** Transporte › Transportadores › Abrir › separador **Carrinhas**, e Transporte › Frota da escola › separador **Carrinhas**
 **Quem vê:** Gestor do transporte, Director, Director pedagógico, Director financeiro, Funcionário das finanças, Chefe da secretaria, Funcionário da secretaria
 **Quem regista e corrige:** Gestor do transporte, Director
 

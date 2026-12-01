@@ -11,7 +11,7 @@ O menu do proprietário de carrinhas que trabalha com a escola. Mostra só o que
 
 ## Entrar
 
-A conta do proprietário é criada pelo gestor do transporte da escola, em [Transporte › Proprietários](../transporte/proprietarios.md#dar-acesso-ao-proprietario), ou pela ELIXIR, para os transportadores da rede ELIXIR. O proprietário entra com o telemóvel e a senha inicial que lhe dão, e muda-a na primeira entrada.
+A conta do proprietário é criada pelo gestor do transporte da escola, em [Transporte › Transportadores](../transporte/proprietarios.md#dar-acesso-ao-proprietario), ou pela ELIXIR, para os transportadores da rede ELIXIR. O proprietário entra com o telemóvel e a senha inicial que lhe dão, e muda-a na primeira entrada.
 
 O transporte é uma entidade própria, como a escola: ao entrar, o proprietário está no seu transporte, com o seu nome e o seu logótipo, e não no da escola. Vai direito ao **Resumo**.
 

@@ -1,6 +1,6 @@
 # Acordos
 
-**Menu:** Transporte › Acordos
+**Menu:** Transporte › Acordos (todos os transportadores) e Transporte › Transportadores › Abrir › separador **Convénio** (um transportador)
 **Quem vê:** Gestor do transporte, Director, Director pedagógico, Director financeiro, Funcionário das finanças, Chefe da secretaria, Funcionário da secretaria
 **Quem regista e muda:** Gestor do transporte, Director
 
