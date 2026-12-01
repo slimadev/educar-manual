@@ -203,6 +203,8 @@
   {"etapa": "transporte", "ficheiro": "menus/proprietario/img/acertos.png", "perfil": "845551234", "url": "/owner/settlements", "legenda": "Acertos do proprietário com a escola"},
   {"etapa": "transporte", "ficheiro": "menus/proprietario/img/cobranca.png", "perfil": "845551234", "url": "/owner/billing", "legenda": "A cobrança do transportador"},
   {"etapa": "transporte", "ficheiro": "menus/proprietario/img/recibo.png", "perfil": "845551234", "url": "/owner/billing/receipts/{recibo_transportador}", "legenda": "Recibo do transportador", "pdf": true},
+  {"etapa": "transporte", "ficheiro": "menus/proprietario/img/pedidos-de-lugar.png", "perfil": "845551234", "url": "/owner/seat-requests", "legenda": "Pedidos de lugar nas rotas do transportador"},
+  {"etapa": "transporte", "ficheiro": "menus/estudante/img/transporte.png", "perfil": "aluno", "url": "/student/transport", "legenda": "Procurar transporte com lugar"},
   {"etapa": "transporte", "ficheiro": "menus/proprietario/img/os-meus-dados.png", "perfil": "845551234", "url": "/owner/profile", "legenda": "Os dados do proprietário"},
   {"etapa": "transporte", "ficheiro": "menus/transporte/img/pedidos.png", "perfil": "transporte", "url": "/transport/routes?year_id={ano}", "legenda": "Pedidos dos proprietários à espera da escola"},
   {"etapa": "transporte", "ficheiro": "menus/transporte/img/dar-acesso.png", "perfil": "transporte", "url": "/transport/owners", "legenda": "Dar acesso ao proprietário", "clicar": ["button:has-text('Dar acesso')"]}

@@ -29,6 +29,15 @@ O preço fica o da inscrição: mudar depois o preço da zona não muda as inscr
 
 O aluno e os encarregados com conta na app são avisados da inscrição, e o encarregado recebe também o aviso por email, se a escola enviar emails.
 
+## Pedidos de lugar
+
+Os encarregados (na app) e os alunos (na área do aluno) procuram transporte com lugar até à escola e pedem lugar. Os pedidos à espera aparecem no topo de **Inscrições**, com o aluno, a rota, a zona, o sentido, os meses, o preço e de quem é a carrinha.
+
+- **Aceitar e inscrever** inscreve o aluno, como uma inscrição feita aqui; o encarregado é avisado.
+- **Recusar** pede o motivo, que o encarregado vê.
+
+Os pedidos nas rotas de um transportador chegam-lhe também, em [Proprietário › Pedidos de lugar](../proprietario/pedidos-de-lugar.md): responde quem chegar primeiro. Na ficha de um transportador, o separador **Inscrições** mostra só os pedidos das suas rotas.
+
 ## Lista de espera
 
 Quando a rota está cheia no sentido escolhido, o aluno fica **Em lista de espera**, sem mensalidades. Quando um aluno sai da rota, o gestor do transporte e o chefe da secretaria recebem um aviso com o primeiro da lista. Use **Dar o lugar**: as mensalidades começam a contar no mês seguinte, e o encarregado é avisado.

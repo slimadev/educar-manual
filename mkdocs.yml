@@ -181,6 +181,7 @@ nav:
           - "Visão geral e resumo": menus/proprietario/index.md
           - "Carrinhas e motoristas": menus/proprietario/carrinhas-e-motoristas.md
           - "Rotas e alunos": menus/proprietario/rotas-e-alunos.md
+          - "Pedidos de lugar": menus/proprietario/pedidos-de-lugar.md
           - "Cobrança": menus/proprietario/cobranca.md
           - "Acertos e os meus dados": menus/proprietario/acertos-e-dados.md
       - "Relatórios e Estatísticas":
@@ -218,3 +219,4 @@ nav:
           - "Calendário de Avaliações": menus/estudante/calendario-de-avaliacoes.md
           - "Avaliações Realizadas": menus/estudante/avaliacoes-realizadas.md
           - "Inquérito aos professores": menus/estudante/inquerito-aos-professores.md
+          - "Transporte": menus/estudante/transporte.md
