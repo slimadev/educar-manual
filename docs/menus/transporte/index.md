@@ -30,7 +30,10 @@ O menu aparece ao gestor do transporte, à direcção (director e director pedag
 |---|---|---|
 | Da escola | A escola, nas contas do aluno | Tudo |
 | De um proprietário, acordo "a escola cobra e repassa" | A escola, nas contas do aluno | A comissão; o resto passa ao proprietário em [Acertos do transporte](../tesouraria/acertos-do-transporte.md) |
-| De um proprietário, acordo "o proprietário cobra directamente" | O proprietário | A comissão que o proprietário entrega à escola |
+| De um proprietário, acordo "o proprietário cobra directamente" | O proprietário, que passa o recibo ([Cobrança](../proprietario/cobranca.md)) | A comissão que o proprietário entrega à escola |
+| De um transportador da rede ELIXIR (acordo automático) | O transportador | Nada: a escola não tem comissão nem vê os pagamentos |
+
+Os alunos e os encarregados também procuram transporte com lugar e pedem lugar: os pedidos chegam ao transportador e aparecem em [Inscrições](inscricoes.md#pedidos-de-lugar).
 
 ## No novo ano lectivo
 
