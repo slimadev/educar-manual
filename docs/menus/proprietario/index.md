@@ -19,7 +19,7 @@ O transporte é uma entidade própria, como a escola: ao entrar, o proprietário
 
 Quem trabalha com várias escolas tem uma só conta. No topo de cada página, em **Escola**, escolhe a escola em que está a trabalhar; a escolha fica guardada para a próxima vez. As carrinhas, os motoristas, os documentos e os seus dados são os mesmos em todas as escolas; as rotas, os alunos e os acertos são de cada escola.
 
-Na app do EDUCAR, o proprietário vê as carrinhas, as rotas com os alunos, os pedidos e os acertos, renova documentos, trata dos motoristas e muda as zonas. Criar rotas e inscrever alunos faz-se no site. Ver [A app](../../primeiros-passos/app.md#proprietario-de-transporte).
+Na app do EDUCAR, o proprietário vê as carrinhas, as rotas com os alunos, os pedidos e os acertos, responde aos pedidos de lugar, regista os pagamentos e passa os recibos, renova documentos, trata dos motoristas e muda as zonas. Criar rotas e inscrever alunos directamente fazem-se no site. Ver [O transporte na app](../../primeiros-passos/app-transporte.md#proprietario-de-transporte).
 
 ## Resumo
 

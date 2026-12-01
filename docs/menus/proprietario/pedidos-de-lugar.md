@@ -15,3 +15,7 @@ Cada pedido mostra o aluno, a classe e a turma, a rota, a zona, o sentido, os me
 Em **Pedidos respondidos** ficam os pedidos já aceites, recusados ou anulados.
 
 A escola também vê os pedidos, em [Transporte › Inscrições](../transporte/inscricoes.md#pedidos-de-lugar).
+
+## Na app
+
+Na app, os pedidos de lugar estão no topo de **Pedidos**: ver [Responder a um pedido de lugar](../../primeiros-passos/app-transporte.md#responder-a-um-pedido-de-lugar).

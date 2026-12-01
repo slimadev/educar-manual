@@ -23,3 +23,7 @@ O pedido vai ao transportador da carrinha, ou à escola, se a carrinha é da esc
 **Os seus pedidos de lugar** mostra cada pedido com o estado: **À espera de resposta**, **Aceite**, **Recusado** (com o motivo) ou **Anulado**. Um pedido à espera anula-se com **Anular**. Só se pode ter um pedido à espera de cada vez.
 
 Quem já está inscrito no transporte (ou em lista de espera) não pede lugar: a rota, a carrinha e o motorista estão na app, e as mensalidades no [Perfil](perfil.md).
+
+## Na app
+
+O encarregado faz o mesmo na app, em **Mais › Transporte › Procurar transporte**: ver [O transporte na app](../../primeiros-passos/app-transporte.md#procurar-transporte-e-pedir-lugar).

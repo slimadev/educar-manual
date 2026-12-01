@@ -54,3 +54,7 @@ Se a ELIXIR combinou que as mensalidades se pagam **só pelo ELIXIR Pay**, os pa
 
 !!! note "Quando é a escola que cobra"
     Se o acordo do ano é **a escola cobra e repassa**, as mensalidades estão nas contas da escola e o que cabe ao transportador vem em [Acertos](acertos-e-dados.md#acertos).
+
+## Na app
+
+Na app, a Cobrança abre-se no início ou em Acertos, com os mesmos passos: ver [Registar um pagamento](../../primeiros-passos/app-transporte.md#registar-um-pagamento).
