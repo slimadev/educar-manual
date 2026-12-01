@@ -43,7 +43,7 @@ Cada proprietário é uma entidade no EDUCAR, identificada pelo NUIT, com o seu 
 
 ## Transportadores da rede ELIXIR
 
-Alguns transportadores são da rede ELIXIR: aparecem com **Rede ELIXIR**. É a ELIXIR que os liga às escolas onde fazem transporte e lhes dá acesso; a escola não corrige os seus dados nem lhes dá acesso. Registar aqui o NUIT de um transportador da rede não o liga à escola: fale com a ELIXIR.
+Alguns transportadores são da rede ELIXIR: aparecem com **Rede ELIXIR**. É a ELIXIR que os liga às escolas onde fazem transporte e lhes dá acesso; a escola não corrige os seus dados nem lhes dá acesso. Cobram sempre directamente aos encarregados, e a escola não tem comissão sobre eles nem vê os seus pagamentos: o acordo de cada ano é automático (ver [Acordos](acordos.md)). Registar aqui o NUIT de um transportador da rede não o liga à escola: fale com a ELIXIR.
 
 Um proprietário registado pela escola pode passar para a rede ELIXIR, com as carrinhas, as rotas e as inscrições que tem.
 

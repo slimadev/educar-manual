@@ -46,5 +46,11 @@ Em **Os seus recibos** escolhe o tipo de documento que passa:
 
 Cada tipo tem a sua numeração por ano (R 2026/1, R 2026/2… ou FR 2026/1…). A mudança vale para os recibos seguintes.
 
+## Comissão da ELIXIR
+
+Os transportadores da rede ELIXIR pagam à ELIXIR uma comissão fixa por aluno inscrito e por mês, em todas as escolas onde trabalham. O cartão **Comissão da ELIXIR** mostra, mês a mês, os alunos inscritos, a comissão e se já foi paga, e no topo o total **Por pagar à ELIXIR**.
+
+Se a ELIXIR combinou que as mensalidades se pagam **só pelo ELIXIR Pay**, os pagamentos não se registam à mão: **Registar pagamento** não aparece.
+
 !!! note "Quando é a escola que cobra"
     Se o acordo do ano é **a escola cobra e repassa**, as mensalidades estão nas contas da escola e o que cabe ao transportador vem em [Acertos](acertos-e-dados.md#acertos).

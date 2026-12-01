@@ -25,6 +25,10 @@ Um proprietário sem acordo no ano não pode ter alunos inscritos nas suas carri
 
 Uma carrinha particular tem 20 alunos a 1 500 MT, a escola cobra e a comissão é de 10 %. Em Março pagam 18 alunos: 27 000 MT. No acerto, a escola fica com 2 700 MT e paga 24 300 MT ao proprietário. Os dois meses em dívida entram no acerto do mês em que forem pagos.
 
+## Transportadores da rede ELIXIR
+
+Com um transportador da rede ELIXIR o acordo é automático, em cada ano: **o proprietário cobra directamente**, sem comissão da escola. Aparece com **Rede ELIXIR** e não se muda nem se apaga, e o transportador não aparece na escolha de um acordo novo.
+
 ## Copiar do ano anterior
 
 Num ano ainda sem acordos, **Copiar do ano anterior** copia os acordos dos proprietários que ainda trabalham com a escola. Reveja os valores.
