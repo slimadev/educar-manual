@@ -112,6 +112,7 @@
   {"etapa": "rh", "ficheiro": "menus/ponto/img/os-meus-pedidos.png", "perfil": "caixa", "url": "/hr/me/leave", "legenda": "Os pedidos do colaborador e o saldo de férias do ano"},
   {"etapa": "rh", "ficheiro": "menus/recursos-humanos/img/folha-de-salarios.png", "perfil": "rh", "url": "/hr/payroll?month={folha_mes}", "legenda": "A folha do mês, fechada: os totais, as contas a pagar na Tesouraria e o salário de cada colaborador"},
   {"etapa": "rh", "ficheiro": "menus/recursos-humanos/img/folha-colaborador.png", "perfil": "rh", "url": "/hr/payroll/employee/{colaborador_caixa}?month={folha_mes}", "legenda": "O salário de um colaborador: faltas, subsídio isento, horas extra aprovadas e um adiantamento"},
+  {"etapa": "rh", "ficheiro": "menus/recursos-humanos/img/ficheiro-para-o-banco.png", "perfil": "rh", "url": "/hr/payroll/bank?month={folha_mes}", "legenda": "Conferir antes de gerar: quem entra no ficheiro e quem fica de fora", "inteira": true},
   {"etapa": "rh", "ficheiro": "menus/recursos-humanos/img/regras-da-folha.png", "perfil": "rh", "url": "/hr/payroll/rules", "legenda": "As regras da folha (a tabela do IRPS da imagem é um exemplo)", "inteira": true},
   {"etapa": "rh", "ficheiro": "menus/recursos-humanos/img/colaborador-subsidios.png", "perfil": "rh", "url": "/hr/employees/{colaborador}?tab=contract", "legenda": "Os subsídios de um colaborador", "alvo": ".card:has(h6:text-is('Subsídios'))"},
   {"etapa": "rh", "ficheiro": "menus/ponto/img/os-meus-recibos.png", "perfil": "caixa", "url": "/hr/me/payslips", "legenda": "Os recibos do colaborador"},

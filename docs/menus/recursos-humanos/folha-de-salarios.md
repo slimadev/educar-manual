@@ -76,7 +76,26 @@ As contas a pagar seguem as regras da Tesouraria (a aprovação do director fina
 
 ## Ficheiro para o banco
 
-**Ficheiro para o banco** descarrega um Excel com a conta a debitar, a data do pagamento e, por colaborador, o nome, o NUIT, o banco, a conta, o NIB e o valor líquido.
+O botão **Ficheiro para o banco** aparece quando a folha está fechada. Só o gestor de recursos humanos e o director o usam.
+
+![Conferir antes de gerar: quem entra no ficheiro e quem fica de fora](img/ficheiro-para-o-banco.png)
+
+1. Confira o total do ficheiro, o total de quem fica de fora, a conta a debitar e a data do pagamento.
+2. Veja **Ficam de fora** e o motivo de cada um.
+3. Carregue em **Gerar o ficheiro**. O Excel descarrega sozinho.
+
+| Motivo | O que fazer |
+|---|---|
+| Sem NIB | Preencher o NIB na ficha do colaborador |
+| NIB errado | Conferir os algarismos na ficha do colaborador |
+| Recebe por carteira móvel | Pagar pela carteira móvel |
+| Sem valor a receber | Nada |
+
+Depois de corrigir o NIB na ficha, volte a este ecrã: não é preciso reabrir a folha. Um NIB diferente do que estava na ficha quando a folha foi calculada fica marcado com **Mudou depois do cálculo**: confirme-o com o colaborador antes de pagar.
+
+**Ficheiros já gerados** mostra quem gerou cada ficheiro, quando e com que total, e deixa descarregá-lo outra vez. Se gerar um segundo ficheiro do mesmo mês, o sistema avisa: enviar os dois ao banco paga duas vezes. Se reabriu a folha, não use os ficheiros marcados com **Antes de a folha ser reaberta**.
+
+O ficheiro não envia dinheiro. Depois de o banco pagar, as finanças registam o pagamento em Tesouraria › Contas a pagar.
 
 ## Regras da folha
 
